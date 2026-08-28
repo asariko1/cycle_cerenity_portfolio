@@ -1,153 +1,201 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth scroll-pt-28">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Peri | asariko</title>
-  <meta name="description" content="Peri is a calm, privacy-first cycle tracking app designed for clarity, comfort, and simplicity." />
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-          },
-          colors: {
-            slate: {
-              850: '#1f2937',
-            }
-          }
-        }
-      }
-    }
-  </script>
-
-  <!-- Custom CSS -->
-    <link rel="stylesheet" href="/style.css">
-
-  <style>
-    h1.text-slate-900,
-    h2.text-slate-900 {
-      color: #2c3e50 !important;
-    }
-
-    header a.text-slate-900 {
-      color: #2c3e50 !important;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peri | asariko</title>
+<meta name="description" content="Peri is a calm, privacy-first cycle tracking app designed for clarity, comfort, and simplicity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; -webkit-font-smoothing: antialiased; font-family: 'Inter', system-ui, sans-serif; background: #FFFFFF; color: #2C3E50; }
+  a { color: #B24E17; text-decoration: none; }
+  a:hover { color: #8F3E10; }
+  ::selection { background: #F0DCC5; color: #2C3E50; }
+</style>
 </head>
+<body>
 
-<body class="bg-white text-slate-900 selection:bg-slate-200 selection:text-slate-900 font-sans">
+<header style="position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid #EFEAE0;">
+  <div style="max-width: 1120px; margin: 0 auto; padding: 20px 32px; display: flex; align-items: center; justify-content: space-between;">
+    <a href="https://asariko.net" style="font-size: 19px; font-weight: 700; letter-spacing: -0.02em; color: #2C3E50;">asariko</a>
+    <nav style="display: flex; align-items: center; gap: 32px;">
+      <a href="https://asariko.net" style="font-size: 14px; font-weight: 500; color: #8B93A1;">Home</a>
+      <a href="https://asariko.net/projects" style="font-size: 14px; font-weight: 500; color: #8B93A1;">Projects</a>
+      <a href="https://asariko.net/#about" style="font-size: 14px; font-weight: 500; color: #8B93A1;">About</a>
+      <a href="https://asariko.net/#contact" style="font-size: 14px; font-weight: 500; color: #8B93A1;">Contact</a>
+    </nav>
+  </div>
+</header>
 
-  <!-- Navbar -->
-    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300 py-6">
-        <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 flex items-center justify-between">
-            <a href="https://asariko.net" class="text-xl font-bold tracking-tight text-slate-900 z-50 relative">asariko</a>
+<main style="max-width: 1120px; margin: 0 auto; padding: 72px 32px 0;">
 
-            <!-- Desktop Nav -->
-            <nav class="hidden md:flex items-center gap-8">
-                <a href="https://asariko.net" class="text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors">Home</a>
-                <a href="https://asariko.net/projects" class="text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors">Projects</a>
-                <a href="https://asariko.net/#about" class="text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors">About</a>
-                <a href="https://asariko.net/#contact" class="text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors">Contact</a>
-            </nav>
-
-            <!-- Mobile Menu Button -->
-            <button id="mobile-menu-btn" class="md:hidden text-slate-900 p-2 z-50 relative" aria-label="Toggle menu">
-                <i data-lucide="menu" class="w-6 h-6"></i>
-            </button>
-        </div>
-
-        <!-- Mobile Nav Overlay -->
-        <div id="mobile-menu" class="fixed top-0 left-0 w-screen h-screen bg-white/70 backdrop-blur-sm z-40 flex flex-col items-center justify-center gap-8 hidden opacity-0 transition-opacity duration-300">
-            <a href="https://asariko.net" class="mobile-link text-2xl font-medium text-slate-900">Home</a>
-            <a href="https://asariko.net/projects" class="mobile-link text-2xl font-medium text-slate-900">Projects</a>
-            <a href="https://asariko.net/#about" class="mobile-link text-2xl font-medium text-slate-900">About</a>
-            <a href="https://asariko.net/#contact" class="mobile-link text-2xl font-medium text-slate-900">Contact</a>
-        </div>
-    </header>
-
-  <main class="pt-28 flex-grow w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 flex flex-col gap-24 md:gap-32 pb-24">
-
-    <section class="scroll-mt-24">
-      <article class="flex flex-col gap-12">
-
-        <div class="max-w-3xl">
-          <h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">Peri</h1>
-          <p class="text-xl text-slate-400 font-light mb-6">
-            Track your cycle with calm, clear insights and predictions.
-          </p>
-          <p class="text-slate-600 leading-relaxed text-lg mb-8">
-            Peri is a calm and private cycle tracking app designed to help you understand your rhythm, log symptoms, and view predictions with clarity. Built with simplicity in mind, it keeps the experience focused, gentle, and easy to use.
-          </p>
-
-          <div class="flex flex-wrap items-center gap-4">
-            <a
-              href="/terms"
-              class="inline-flex items-center gap-2 bg-[#2c3e50] text-white px-6 py-3.5 rounded-lg text-sm font-medium transition-transform hover:-translate-y-0.5 hover:shadow-lg hover:shadow-slate-900/20">
-              Terms
-              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-            </a>
-
-            <a
-              href="/privacy"
-              class="inline-flex items-center gap-2 border border-slate-200 text-slate-700 px-6 py-3.5 rounded-lg text-sm font-medium hover:bg-slate-50 hover:border-slate-300 transition-all">
-              Privacy
-              <i data-lucide="shield" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Image Grid -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div class="aspect-[3/4] rounded-lg overflow-hidden bg-slate-50 transition-transform duration-300 hover:-translate-y-1 hover:scale-[1.04] hover:shadow-md">
-            <img src="https://asariko.net/assets/cycle_serenity/c1.webp" class="w-full h-full object-contain bg-slate-50 transition-transform duration-500" alt="Peri screen 1">
-          </div>
-
-          <div class="aspect-[3/4] rounded-lg overflow-hidden bg-slate-50 transition-transform duration-300 hover:-translate-y-1 hover:scale-[1.04] hover:shadow-md">
-            <img src="https://asariko.net/assets/cycle_serenity/c2.webp" class="w-full h-full object-contain bg-slate-50 transition-transform duration-500" alt="Peri screen 2">
-          </div>
-        </div>
-
-      </article>
-    </section>
-
-  </main>
-
-  <footer class="py-8 text-slate-400 text-sm border-t border-slate-100 mt-12">
-    <div class="flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-between sm:items-center sm:text-left max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-      <span>&copy; <span id="year"></span> asariko</span>
-
-      <div class="flex flex-col items-center gap-2 sm:flex-row sm:gap-4 sm:justify-end">
-        <span>Built with simplicity</span>
-
-        <div class="flex items-center gap-2">
-          <a href="/terms" class="hover:text-slate-900 transition-colors">Terms</a>
-          <span class="text-slate-300">·</span>
-          <a href="/privacy" class="hover:text-slate-900 transition-colors">Privacy</a>
-        </div>
+  <!-- Hero -->
+  <section style="display: flex; flex-direction: column; gap: 28px; max-width: 700px;">
+    <div style="display: flex; align-items: center; gap: 16px;">
+      <img src="assets/peri-icon.png" alt="Peri app icon" style="width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 6px 20px rgba(217,96,28,0.22);">
+      <div>
+        <h1 style="font-size: 40px; font-weight: 800; margin: 0; letter-spacing: -0.02em; color: #2C3E50;">Peri</h1>
+        <p style="margin: 2px 0 0; font-size: 14px; font-weight: 600; color: #B24E17; text-transform: uppercase; letter-spacing: 0.06em;">Cycle tracking, kept simple</p>
       </div>
     </div>
-  </footer>
 
-  <script>
-    lucide.createIcons();
-    document.getElementById("year").textContent = new Date().getFullYear();
+    <p style="font-size: 19px; line-height: 1.6; color: #4B5A6B; margin: 0;">
+      Peri is a calm and private cycle tracking app designed to help you understand your rhythm, log symptoms, and view predictions with clarity. Built with simplicity in mind, it keeps the experience focused, gentle, and easy to use.
+    </p>
 
-    
-  </script>
-  <script src="/script.js"></script>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+      <span style="font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 100px; background: #FBF3E8; color: #B24E17; border: 1px solid #F1DFC4;">Free, no paywall</span>
+      <span style="font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 100px; background: #EAF6FC; color: #1A7FA6; border: 1px solid #D3ECF6;">No account needed</span>
+      <span style="font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 100px; background: #F3F1EC; color: #5B6675; border: 1px solid #E7E2D8;">Data stays on device</span>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 4px;">
+      <a href="https://peri.asariko.net/terms/" style="display: inline-flex; align-items: center; gap: 8px; background: #2C3E50; color: #fff; padding: 13px 24px; border-radius: 10px; font-size: 14px; font-weight: 600;">
+        Terms
+        <i data-lucide="external-link" style="width: 14px; height: 14px;"></i>
+      </a>
+      <a href="https://peri.asariko.net/privacy/" style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid #E7E2D8; color: #2C3E50; padding: 13px 24px; border-radius: 10px; font-size: 14px; font-weight: 600;">
+        Privacy
+        <i data-lucide="shield" style="width: 14px; height: 14px;"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Screens -->
+  <section style="margin-top: 72px;">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+      <div style="grid-column: span 2; aspect-ratio: 16/13; display: flex; align-items: center; justify-content: center;">
+        <img src="assets/peri-ring2.webp" alt="Peri cycle ring showing day and phase" style="width: 100%; height: 100%; object-fit: contain;">
+      </div>
+      <div style="background: #FFFFFF; border-radius: 20px; aspect-ratio: 9/13; padding: 28px; display: flex; flex-direction: column; justify-content: center; gap: 12px;">
+        <h3 style="font-size: 22px; font-weight: 700; letter-spacing: -0.01em; color: #2C3E50; margin: 0;">Clarity at a glance</h3>
+        <p style="font-size: 17px; line-height: 1.6; color: #2C3E50; margin: 0;">Peri is a calm, private cycle tracking app. <em style="font-style: normal;">One ring on the home screen shows your day and phase at a glance, no digging through menus to understand where you are.</em></p>
+      </div>
+      <div style="background: #FFFFFF; border-radius: 20px; aspect-ratio: 9/13; padding: 28px; display: flex; flex-direction: column; justify-content: center; gap: 12px;">
+        <h3 style="font-size: 22px; font-weight: 700; letter-spacing: -0.01em; color: #2C3E50; margin: 0;">Your data, exportable</h3>
+        <p style="font-size: 17px; line-height: 1.6; color: #2C3E50; margin: 0;">Turn your cycle history into a clean PDF report — handy to keep for yourself or bring to a doctor.</p>
+      </div>
+      <div style="grid-column: span 2; background: #F7F1E6; border-radius: 20px; overflow: hidden; aspect-ratio: 16/10;">
+        <img src="assets/peri-export.webp" alt="Peri cycle history PDF export" style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+      </div>
+      <div style="background: #FFFFFF; border-radius: 20px; aspect-ratio: 9/13; padding: 28px; display: flex; flex-direction: column; justify-content: center; gap: 12px;">
+        <h3 style="font-size: 22px; font-weight: 700; letter-spacing: -0.01em; color: #2C3E50; margin: 0;">Calendar or ruler</h3>
+        <p style="font-size: 17px; line-height: 1.6; color: #2C3E50; margin: 0;">Browse a full month grid, or scrub a day-by-day ruler — pick whichever fits how you think about time.</p>
+      </div>
+      <div style="background: #F7F1E6; border-radius: 20px; aspect-ratio: 9/13; padding: 20px; display: flex; align-items: center; justify-content: center;">
+        <img src="assets/calander-view.webp" alt="Peri month calendar view" style="width: 100%; height: 100%; object-fit: contain;">
+      </div>
+      <div style="background: #F7F1E6; border-radius: 20px; aspect-ratio: 9/13; padding: 20px; display: flex; align-items: center; justify-content: center;">
+        <img src="assets/rular-viw.webp" alt="Peri ruler calendar view" style="width: 100%; height: 100%; object-fit: contain;">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section style="margin-top: 96px;">
+    <h2 style="font-size: 28px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; color: #2C3E50;">What's inside</h2>
+    <p style="font-size: 16px; color: #8B93A1; margin: 0 0 40px; max-width: 560px;">Everything is unlocked from the first launch. No tiers, no upsells.</p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 4px 32px;">
+
+      <div style="display: flex; gap: 16px; padding: 24px 0; border-top: 1px solid #EFEAE0;">
+        <div style="flex-shrink: 0; width: 40px; height: 40px; border-radius: 10px; background: #FBF3E8; display: flex; align-items: center; justify-content: center;">
+          <i data-lucide="circle-dot" style="width: 19px; height: 19px; color: #B24E17;"></i>
+        </div>
+        <div>
+          <h3 style="font-size: 16px; font-weight: 600; margin: 0 0 6px; color: #2C3E50;">One ring, the whole picture</h3>
+          <p style="font-size: 14.5px; line-height: 1.55; color: #6B7482; margin: 0;">A single ring on the home screen shows your cycle day and phase at a glance.</p>
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 16px; padding: 24px 0; border-top: 1px solid #EFEAE0;">
+        <div style="flex-shrink: 0; width: 40px; height: 40px; border-radius: 10px; background: #EAF6FC; display: flex; align-items: center; justify-content: center;">
+          <i data-lucide="calendar-days" style="width: 19px; height: 19px; color: #1A7FA6;"></i>
+        </div>
+        <div>
+          <h3 style="font-size: 16px; font-weight: 600; margin: 0 0 6px; color: #2C3E50;">Calendar or ruler</h3>
+          <p style="font-size: 14.5px; line-height: 1.55; color: #6B7482; margin: 0;">Browse a full month grid, or scrub a day-by-day ruler — pick whichever fits how you think.</p>
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 16px; padding: 24px 0; border-top: 1px solid #EFEAE0;">
+        <div style="flex-shrink: 0; width: 40px; height: 40px; border-radius: 10px; background: #FBF3E8; display: flex; align-items: center; justify-content: center;">
+          <i data-lucide="file-down" style="width: 19px; height: 19px; color: #B24E17;"></i>
+        </div>
+        <div>
+          <h3 style="font-size: 16px; font-weight: 600; margin: 0 0 6px; color: #2C3E50;">History you can export</h3>
+          <p style="font-size: 14.5px; line-height: 1.55; color: #6B7482; margin: 0;">Past cycles as text or graph, and exportable as a PDF whenever you need it.</p>
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 16px; padding: 24px 0; border-top: 1px solid #EFEAE0;">
+        <div style="flex-shrink: 0; width: 40px; height: 40px; border-radius: 10px; background: #EAF6FC; display: flex; align-items: center; justify-content: center;">
+          <i data-lucide="lock" style="width: 19px; height: 19px; color: #1A7FA6;"></i>
+        </div>
+        <div>
+          <h3 style="font-size: 16px; font-weight: 600; margin: 0 0 6px; color: #2C3E50;">Private by design</h3>
+          <p style="font-size: 14.5px; line-height: 1.55; color: #6B7482; margin: 0;">Your data stays on your device. No account, no sign-up, no servers involved.</p>
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 16px; padding: 24px 0; border-top: 1px solid #EFEAE0;">
+        <div style="flex-shrink: 0; width: 40px; height: 40px; border-radius: 10px; background: #FBF3E8; display: flex; align-items: center; justify-content: center;">
+          <i data-lucide="ban" style="width: 19px; height: 19px; color: #B24E17;"></i>
+        </div>
+        <div>
+          <h3 style="font-size: 16px; font-weight: 600; margin: 0 0 6px; color: #2C3E50;">No ads. No paywall.</h3>
+          <p style="font-size: 14.5px; line-height: 1.55; color: #6B7482; margin: 0;">Every feature is free from day one. Nothing sits behind a subscription.</p>
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 16px; padding: 24px 0; border-top: 1px solid #EFEAE0;">
+        <div style="flex-shrink: 0; width: 40px; height: 40px; border-radius: 10px; background: #EAF6FC; display: flex; align-items: center; justify-content: center;">
+          <i data-lucide="bell" style="width: 19px; height: 19px; color: #1A7FA6;"></i>
+        </div>
+        <div>
+          <h3 style="font-size: 16px; font-weight: 600; margin: 0 0 6px; color: #2C3E50;">Gentle reminders</h3>
+          <p style="font-size: 14.5px; line-height: 1.55; color: #6B7482; margin: 0;">Notifications for upcoming periods and ovulation, without being pushy about it.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Closing band -->
+  <section style="margin-top: 96px; background: #F4F6F9; border-radius: 20px; padding: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px;">
+    <div>
+      <h2 style="font-size: 30px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; color: #2C3E50; margin: 0 0 12px; max-width: 480px;">Track your cycle with calm, clear insights and predictions.</h2>
+      <p style="font-size: 15px; color: #8B93A1; margin: 0;">Private by design, and free to use — no limits, no tiers.</p>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; flex-shrink: 0;">
+      <a href="https://peri.asariko.net/terms/" style="display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid #E7E2D8; color: #2C3E50; padding: 13px 24px; border-radius: 10px; font-size: 14px; font-weight: 600;">
+        Terms
+        <i data-lucide="external-link" style="width: 14px; height: 14px;"></i>
+      </a>
+      <a href="https://peri.asariko.net/privacy/" style="display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid #E7E2D8; color: #2C3E50; padding: 13px 24px; border-radius: 10px; font-size: 14px; font-weight: 600;">
+        Privacy
+        <i data-lucide="shield" style="width: 14px; height: 14px;"></i>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer style="margin-top: 96px; padding: 32px; border-top: 1px solid #EFEAE0;">
+  <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; align-items: center; text-align: center;">
+    <span style="font-size: 13px; color: #A7ADB6;">&copy; <span id="year"></span> asariko &middot; Built with simplicity</span>
+    <div style="display: flex; align-items: center; gap: 12px;">
+      <a href="/terms" style="font-size: 13px; color: #8B93A1;">Terms</a>
+      <span style="color: #D8D2C6;">&middot;</span>
+      <a href="/privacy" style="font-size: 13px; color: #8B93A1;">Privacy</a>
+    </div>
+  </div>
+</footer>
+
 <script>
   lucide.createIcons();
   document.getElementById("year").textContent = new Date().getFullYear();
