@@ -1,32 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Peri | asariko</title>
-<meta name="description" content="Peri is a calm, privacy-first cycle tracking app designed for clarity, comfort, and simplicity.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script src="https://unpkg.com/lucide@latest"></script>
-<style>
-  * { box-sizing: border-box; }
-  body { margin: 0; -webkit-font-smoothing: antialiased; }
-  a { color: #B24E17; text-decoration: none; }
-  a:hover { color: #8F3E10; }
-  ::selection { background: #F0DCC5; color: #2C3E50; }
-  @media (max-width: 680px) {
-    .nav-links { display: none !important; }
-    .hero-icon { width: 44px !important; height: 44px !important; }
-    .hero-title { font-size: 28px !important; }
-    .hero-kicker { font-size: 12px !important; }
-    .hero-desc { font-size: 16px !important; }
-    .screens-row { grid-template-columns: 1fr !important; }
-    .screens-row > div { aspect-ratio: auto !important; min-height: 260px; }
-    .band { flex-direction: column; align-items: flex-start !important; padding: 28px !important; }
-    .band h2 { font-size: 24px !important; }
-  }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peri — Cycle tracking, kept simple</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; -webkit-font-smoothing: antialiased; }
+    a { color: #B24E17; text-decoration: none; }
+    a:hover { color: #8F3E10; }
+    ::selection { background: #F0DCC5; color: #2C3E50; }
+    @media (max-width: 680px) {
+      .nav-links { display: none !important; }
+      .hero-icon { width: 44px !important; height: 44px !important; }
+      .hero-title { font-size: 28px !important; }
+      .hero-kicker { font-size: 12px !important; }
+      .hero-desc { font-size: 16px !important; }
+      .screens-row { grid-template-columns: 1fr !important; }
+      .screens-row > div { aspect-ratio: auto !important; min-height: 260px; }
+      .band { flex-direction: column; align-items: flex-start !important; padding: 28px !important; }
+      .band h2 { font-size: 24px !important; }
+    }
+  </style>
+
+
 </head>
 <body>
 <div style="font-family: 'Inter', system-ui, sans-serif; background: #FFFFFF; color: #2C3E50; min-height: 100vh;">
@@ -46,7 +48,8 @@
   <main style="max-width: 1120px; margin: 0 auto; padding: 72px 32px 0;">
 
     <!-- Hero -->
-    <section style="display: flex; flex-direction: column; gap: 28px; max-width: 700px;">
+    <section style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; align-items: center;">
+    <div style="display: flex; flex-direction: column; gap: 28px;">
       <div style="display: flex; align-items: center; gap: 16px;">
         <img src="assets/peri-icon.png" alt="Peri app icon" class="hero-icon" style="width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 6px 20px rgba(217,96,28,0.22);">
         <div>
@@ -59,10 +62,10 @@
         Peri is a calm and private cycle tracking app designed to help you understand your rhythm, log symptoms, and view predictions with clarity. Built with simplicity in mind, it keeps the experience focused, gentle, and easy to use.
       </p>
 
-      <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-        <span style="font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 100px; background: #FBF3E8; color: #B24E17; border: 1px solid #F1DFC4;">Free, no paywall</span>
-        <span style="font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 100px; background: #EAF6FC; color: #1A7FA6; border: 1px solid #D3ECF6;">No account needed</span>
-        <span style="font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 100px; background: #F3F1EC; color: #5B6675; border: 1px solid #E7E2D8;">Data stays on device</span>
+      <div style="display: flex; flex-wrap: nowrap; gap: 8px;">
+        <span style="font-size: 11.5px; font-weight: 600; padding: 6px 12px; border-radius: 100px; background: #FBF3E8; color: #B24E17; border: 1px solid #F1DFC4; white-space: nowrap;">Free, no paywall</span>
+        <span style="font-size: 11.5px; font-weight: 600; padding: 6px 12px; border-radius: 100px; background: #EAF6FC; color: #1A7FA6; border: 1px solid #D3ECF6; white-space: nowrap;">No account needed</span>
+        <span style="font-size: 11.5px; font-weight: 600; padding: 6px 12px; border-radius: 100px; background: #F3F1EC; color: #5B6675; border: 1px solid #E7E2D8; white-space: nowrap;">Data stays on device</span>
       </div>
 
       <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 4px;">
@@ -74,6 +77,16 @@
           Privacy
           <i data-lucide="shield" style="width: 14px; height: 14px;"></i>
         </a>
+      </div>
+    </div>
+
+      <div style="display: flex; align-items: center; justify-content: center;">
+        <div style="width: 260px; border-radius: 44px; background: #2C3E50; padding: 12px; box-shadow: 0 30px 60px -20px rgba(44,62,80,0.35);">
+          <div style="border-radius: 32px; overflow: hidden; background: #fff; aspect-ratio: 9/19.5; position: relative;">
+            <div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 96px; height: 22px; background: #2C3E50; border-radius: 0 0 14px 14px; z-index: 1;"></div>
+            <img src="assets/peri-mainscreen.webp" alt="Peri app home screen" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+        </div>
       </div>
     </section>
 
@@ -109,10 +122,10 @@
           <p style="font-size: 17px; line-height: 1.6; color: #2C3E50; margin: 0;">Browse a full month grid, or scrub a day-by-day ruler — pick whichever fits how you think about time.</p>
         </div>
         <div style="background: #F7F1E6; border-radius: 20px; aspect-ratio: 9/13; padding: 20px; display: flex; align-items: center; justify-content: center;">
-          <img src="assets/calander-view.webp" alt="Peri month calendar view" style="width: 100%; height: 100%; object-fit: contain;">
+          <img src="assets/calendar-view.webp" alt="Peri month calendar view" style="width: 100%; height: 100%; object-fit: contain;">
         </div>
         <div style="background: #F7F1E6; border-radius: 20px; aspect-ratio: 9/13; padding: 20px; display: flex; align-items: center; justify-content: center;">
-          <img src="assets/rular-viw.webp" alt="Peri ruler calendar view" style="width: 100%; height: 100%; object-fit: contain;">
+          <img src="assets/ruler-view.webp" alt="Peri ruler calendar view" style="width: 100%; height: 100%; object-fit: contain;">
         </div>
       </div>
 
@@ -210,7 +223,7 @@
 
   <footer style="margin-top: 96px; padding: 32px; border-top: 1px solid #EFEAE0;">
     <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; align-items: center; text-align: center;">
-      <span style="font-size: 13px; color: #A7ADB6;">© <span id="year"></span> asariko · Built with simplicity</span>
+      <span style="font-size: 13px; color: #A7ADB6;">© 2026 asariko · Built with simplicity</span>
       <div style="display: flex; align-items: center; gap: 12px;">
         <a href="/terms" style="font-size: 13px; color: #8B93A1;">Terms</a>
         <span style="color: #D8D2C6;">·</span>
@@ -220,9 +233,13 @@
   </footer>
 
 </div>
+
+
 <script>
-  lucide.createIcons();
-  document.getElementById("year").textContent = new Date().getFullYear();
+  if (window.lucide) window.lucide.createIcons();
+  document.addEventListener('DOMContentLoaded', function() {
+    if (window.lucide) window.lucide.createIcons();
+  });
 </script>
 </body>
 </html>
