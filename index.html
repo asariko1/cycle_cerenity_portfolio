@@ -16,6 +16,9 @@
     a:hover { color: #8F3E10; }
     ::selection { background: #F0DCC5; color: #2C3E50; }
     @media (max-width: 680px) {
+      .store-badges img { height: 42px !important; }
+      .hero { grid-template-columns: 1fr !important; gap: 40px !important; }
+      .hero-chips { flex-wrap: wrap !important; }
       .nav-links { display: none !important; }
       .hero-icon { width: 44px !important; height: 44px !important; }
       .hero-title { font-size: 28px !important; }
@@ -48,7 +51,7 @@
   <main style="max-width: 1120px; margin: 0 auto; padding: 72px 32px 0;">
 
     <!-- Hero -->
-    <section style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; align-items: center;">
+    <section class="hero" style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; align-items: center;">
     <div style="display: flex; flex-direction: column; gap: 28px;">
       <div style="display: flex; align-items: center; gap: 16px;">
         <img src="assets/peri-icon.png" alt="Peri app icon" class="hero-icon" style="width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 6px 20px rgba(217,96,28,0.22);">
@@ -62,11 +65,16 @@
         Peri is a calm and private cycle tracking app designed to help you understand your rhythm, log symptoms, and view predictions with clarity. Built with simplicity in mind, it keeps the experience focused, gentle, and easy to use.
       </p>
 
-      <div style="display: flex; flex-wrap: nowrap; gap: 8px;">
+      <div class="hero-chips" style="display: flex; flex-wrap: nowrap; gap: 8px;">
         <span style="font-size: 11.5px; font-weight: 600; padding: 6px 12px; border-radius: 100px; background: #FBF3E8; color: #B24E17; border: 1px solid #F1DFC4; white-space: nowrap;">Free, no paywall</span>
         <span style="font-size: 11.5px; font-weight: 600; padding: 6px 12px; border-radius: 100px; background: #EAF6FC; color: #1A7FA6; border: 1px solid #D3ECF6; white-space: nowrap;">No account needed</span>
         <span style="font-size: 11.5px; font-weight: 600; padding: 6px 12px; border-radius: 100px; background: #F3F1EC; color: #5B6675; border: 1px solid #E7E2D8; white-space: nowrap;">Data stays on device</span>
       </div>
+
+      <div class="store-badges" style="display: flex; flex-wrap: nowrap; align-items: center; gap: 12px;">
+          <a href="https://apps.apple.com/app/id6793244672" target="_blank" rel="noopener noreferrer" aria-label="Download Peri on the App Store"><img src="assets/badges/white_apple.png" alt="Download on the App Store" style="height: 48px; width: auto; display: block;"></a>
+          <a href="https://play.google.com/store/apps/details?id=net.asariko.cycleserenity" target="_blank" rel="noopener noreferrer" aria-label="Get Peri on Google Play"><img src="assets/badges/white_google.png" alt="Get it on Google Play" style="height: 48px; width: auto; display: block;"></a>
+        </div>
 
       <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 4px;">
         <a href="https://peri.asariko.net/terms/" style="display: inline-flex; align-items: center; gap: 8px; background: #2C3E50; color: #fff; padding: 13px 24px; border-radius: 10px; font-size: 14px; font-weight: 600;">
@@ -207,6 +215,11 @@
         <h2 style="font-size: 30px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; color: #2C3E50; margin: 0 0 12px; max-width: 480px;">Track your cycle with calm, clear insights and predictions.</h2>
         <p style="font-size: 15px; color: #8B93A1; margin: 0;">Private by design, and free to use — no limits, no tiers.</p>
       </div>
+      <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px; flex-shrink: 0;">
+        <div class="store-badges" style="display: flex; flex-wrap: nowrap; align-items: center; gap: 12px;">
+          <a href="https://apps.apple.com/app/id6793244672" target="_blank" rel="noopener noreferrer" aria-label="Download Peri on the App Store"><img src="assets/badges/white_apple.png" alt="Download on the App Store" style="height: 48px; width: auto; display: block;"></a>
+          <a href="https://play.google.com/store/apps/details?id=net.asariko.cycleserenity" target="_blank" rel="noopener noreferrer" aria-label="Get Peri on Google Play"><img src="assets/badges/white_google.png" alt="Get it on Google Play" style="height: 48px; width: auto; display: block;"></a>
+        </div>
       <div style="display: flex; align-items: center; gap: 12px; flex-shrink: 0;">
         <a href="https://peri.asariko.net/terms/" style="display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid #E7E2D8; color: #2C3E50; padding: 13px 24px; border-radius: 10px; font-size: 14px; font-weight: 600;">
           Terms
@@ -216,6 +229,7 @@
           Privacy
           <i data-lucide="shield" style="width: 14px; height: 14px;"></i>
         </a>
+      </div>
       </div>
     </section>
 
